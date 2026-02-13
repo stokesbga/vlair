@@ -1,0 +1,21 @@
+[package]
+name = "vlair-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+argon2 = "0.5"
+aes-gcm = "0.10"
+rand = "0.8"
+zeroize = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+base32 = "0.5"
+hmac = "0.12"
+sha1 = "0.10"
+arboard = "3"
+base64 = "0.22"
+dirs = "5"

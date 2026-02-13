@@ -1,0 +1,11 @@
+[package]
+name = "vlair-gui"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+vlair-core = { path = "../vlair-core" }
+eframe = "0.30"
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }

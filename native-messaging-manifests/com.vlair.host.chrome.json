@@ -1,0 +1,9 @@
+{
+  "name": "com.vlair.host",
+  "description": "Vlair Password Manager Native Host",
+  "path": "/usr/local/bin/vlair-native-host",
+  "type": "stdio",
+  "allowed_origins": [
+    "chrome-extension://EXTENSION_ID_HERE/"
+  ]
+}

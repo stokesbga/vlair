@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vlair</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Locked state -->
+    <div id="locked-view" class="view">
+      <h2>Vlair</h2>
+      <p class="subtitle">Unlock your vault</p>
+      <input type="password" id="master-password" placeholder="Master password" autofocus>
+      <button id="unlock-btn" class="primary">Unlock</button>
+      <p id="error-msg" class="error hidden"></p>
+    </div>
+
+    <!-- Unlocked state -->
+    <div id="unlocked-view" class="view hidden">
+      <div class="header">
+        <h2>Vlair</h2>
+        <button id="lock-btn" class="small">Lock</button>
+      </div>
+      <input type="text" id="search-input" placeholder="Search entries...">
+      <div id="entries-list"></div>
+      <p id="no-results" class="hint hidden">No entries found</p>
+      <p id="status-msg" class="status hidden"></p>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
